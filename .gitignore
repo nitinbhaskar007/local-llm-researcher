@@ -1,9 +1,80 @@
+# ----------------------------
+# Python / venv
+# ----------------------------
 .venv/
+venv/
+ENV/
+env/
 __pycache__/
-*.pyc
-.env
-.DS_Store
-.ipynb_checkpoints/
+*.py[cod]
+*.pyd
+*.pyo
+*.pbi
+*.egg-info/
 dist/
 build/
-*.egg-info/
+pip-wheel-metadata/
+.eggs/
+
+# ----------------------------
+# Testing / coverage
+# ----------------------------
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+.mypy_cache/
+.pyre/
+.ruff_cache/
+
+# ----------------------------
+# IDEs / editors
+# ----------------------------
+.vscode/
+.idea/
+*.iml
+
+# ----------------------------
+# OS files
+# ----------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ----------------------------
+# Logs / runtime files
+# ----------------------------
+*.log
+logs/
+*.pid
+*.sock
+
+# ----------------------------
+# FastAPI / Uvicorn
+# ----------------------------
+uvicorn.log
+
+# ----------------------------
+# Local outputs / reports
+# (enable if you start saving outputs to disk later)
+# ----------------------------
+outputs/
+reports/
+*.html
+*.json
+*.md
+
+# ----------------------------
+# Secrets / env files
+# ----------------------------
+.env
+.env.*
+*.key
+*.pem
+
+# ----------------------------
+# Docker
+# ----------------------------
+*.tar
